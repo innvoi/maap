@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Unzip source
-        run: unzip Sesame-AG-4059-0.zip -d project
+        run: unzip Sesame-AG-4082-0.1.2.zip -d project
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
